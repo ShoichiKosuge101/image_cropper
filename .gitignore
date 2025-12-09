@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Output folders
+*_cropped/
+
+# Test data
+test_images/
